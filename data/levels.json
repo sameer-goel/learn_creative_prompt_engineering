@@ -1,0 +1,184 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "title": "Level 1: The Power of Creative Prompting",
+      "story": "I've never been a traditional reader. Books always felt like a marathon I couldn't finish. But one day, I flipped the script. I turned ChatGPT into the author, made it ask me questions instead of giving lectures, and suddenly—I was learning deeply, joyfully, and on my terms. With this prompt, I was literally having a one-on-one coaching session with Einstein.",
+      "prompt": "Book-author-as-mentor prompt (AI asks me rights questions to tinker, which lead me to grap the book in best possible ways)",
+      "benefits": ["Non-linear learning", "Persona flexibility", "Joyful curiosity"],
+      "image": "images/level1.png",
+      "questions": [
+        {
+          "question": "What was the key transformation in this creative prompting approach?",
+          "options": [
+            "Making AI ask questions instead of giving lectures",
+            "Reading multiple books simultaneously",
+            "Taking detailed notes while reading",
+            "Setting reading time limits"
+          ],
+          "correct": 0
+        },
+        {
+          "question": "Which benefit best captures the essence of creative prompting?",
+          "options": [
+            "Faster reading speed",
+            "Joyful curiosity",
+            "Better memory retention",
+            "Improved focus"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Level 2: Don't Assume, Ask Deeper",
+      "story": "I noticed AI gave great answers—but only to familiar, popular problems. When I asked something unique, it often assumed too much or gave generic responses. That's when I realized: the quality of its answers depends entirely on the clarity of my questions—and its ability to pause and ask me first. With this approach, I transformed AI from a know-it-all into a curious detective.",
+      "prompt": "Don't assume anything—ask me clarifying questions first.",
+      "benefits": ["Context precision", "Bias awareness", "Empowered dialogue"],
+      "image": "images/level2.png",
+      "questions": [
+        {
+          "question": "Why does AI sometimes give generic responses to unique problems?",
+          "options": [
+            "It lacks processing power",
+            "It assumes too much without clarifying context",
+            "It's designed for simple questions only",
+            "It needs more training data"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What's the core principle of this prompting technique?",
+          "options": [
+            "Ask AI to work faster",
+            "Provide more examples upfront",
+            "Make AI pause and ask clarifying questions first",
+            "Use technical language"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Level 3: Guide the AI to Think from Scratch",
+      "story": "AI amazed me with ready-made solutions. Until it didn't. When I gave it a unique problem—something not on the internet—it struggled. That's when I learned that AI doesn't think unless you guide it to. I started prompting it like a teacher trains a student to think from first principles. The results? Way more insightful. It felt like awakening a sleeping genius.",
+      "prompt": "Don't rely on training. Reason from first principles. Think with me.",
+      "benefits": ["Original thinking", "Illusion detection", "First-principle logic"],
+      "image": "images/level3.png",
+      "questions": [
+        {
+          "question": "When does AI struggle the most according to this story?",
+          "options": [
+            "With complex mathematical problems",
+            "With unique problems not found on the internet",
+            "With creative writing tasks",
+            "With data analysis"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What teaching approach works best for guiding AI thinking?",
+          "options": [
+            "Providing multiple examples",
+            "Using simple language",
+            "Training it like a student to think from first principles",
+            "Breaking problems into smaller parts"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Level 4: Define Before You Build",
+      "story": "I realized AI behaves like many of us—jumping into action before knowing why. When I lacked clarity, it made things worse by offering half-baked solutions. But when I asked it to slow down and help me define the true goal, the noise disappeared. Like blueprints before construction, intention must precede action. This prompt became my compass in the chaos of endless possibilities.",
+      "prompt": "Slow down. Help me define my goal before giving solutions.",
+      "benefits": ["Goal clarity", "Long-term thinking", "Mindful creation"],
+      "image": "images/level4.png",
+      "questions": [
+        {
+          "question": "What common mistake do both humans and AI make according to this story?",
+          "options": [
+            "Working too slowly",
+            "Jumping into action before knowing why",
+            "Overthinking problems",
+            "Avoiding difficult tasks"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What analogy is used to describe the importance of defining goals first?",
+          "options": [
+            "Maps before traveling",
+            "Blueprints before construction",
+            "Recipes before cooking",
+            "Scripts before acting"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Level 5: Listen Within Before Asking Out",
+      "story": "There were times I opened ChatGPT out of anxiety wanting quick answers, quick fixes. But they rarely satisfied. I felt mentally bloated, not nourished. Then I tried this: no internet, no AI, just silence. Surprisingly, my own thoughts gave better clarity. When I brought this inner clarity into AI, magic happened. Answers became mine. It was like having a conversation with my wisest self.",
+      "prompt": "Before giving me external knowledge, help me reflect inward.",
+      "benefits": ["Self-reliance", "Calm clarity", "Authentic alignment"],
+      "image": "images/level5.png",
+      "questions": [
+        {
+          "question": "What feeling did the author experience from quick AI answers?",
+          "options": [
+            "Energized and motivated",
+            "Mentally bloated, not nourished",
+            "Confused but hopeful",
+            "Satisfied and complete"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What happened when inner clarity was brought into AI interaction?",
+          "options": [
+            "AI became more complex",
+            "Answers became faster",
+            "Magic happened - answers became mine",
+            "AI started asking more questions"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Bonus Module: Illusion Detector",
+      "story": "Inspired by Apple's 2025 paper 'The Illusion of Thinking', this module teaches you to spot when AI appears confident but is actually wrong. The goal is to develop discernment between genuine reasoning and convincing illusions. This skill turned me from an AI believer into an AI collaborator.",
+      "prompt": "Help me identify when you're being confident but potentially incorrect.",
+      "benefits": ["Discernment", "Pattern disruption", "Reflective trust"],
+      "image": "images/bonus.png",
+      "questions": [
+        {
+          "question": "What is the main skill this bonus module develops?",
+          "options": [
+            "Faster AI interaction",
+            "Spotting confident but incorrect AI answers",
+            "Writing better prompts",
+            "Understanding AI technology"
+          ],
+          "correct": 1
+        },
+        {
+          "question": "What's the key difference between genuine reasoning and illusion?",
+          "options": [
+            "Speed of response",
+            "Length of answer",
+            "Confidence vs actual correctness",
+            "Use of technical terms"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}

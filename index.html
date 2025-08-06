@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Engineering for Self Growth</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="nav-menu" id="nav-menu">
+        <div class="nav-items">
+            <div class="nav-item" onclick="jumpToLevel(1)" data-level="1">
+                <span class="nav-number">1</span>
+                <span class="nav-title">Creative Prompting</span>
+            </div>
+            <div class="nav-item" onclick="jumpToLevel(2)" data-level="2">
+                <span class="nav-number">2</span>
+                <span class="nav-title">Don't Assume</span>
+            </div>
+            <div class="nav-item" onclick="jumpToLevel(3)" data-level="3">
+                <span class="nav-number">3</span>
+                <span class="nav-title">Think from Scratch</span>
+            </div>
+            <div class="nav-item" onclick="jumpToLevel(4)" data-level="4">
+                <span class="nav-number">4</span>
+                <span class="nav-title">Define Before Build</span>
+            </div>
+            <div class="nav-item" onclick="jumpToLevel(5)" data-level="5">
+                <span class="nav-number">5</span>
+                <span class="nav-title">Listen Within</span>
+            </div>
+            <div class="nav-item" onclick="jumpToLevel(6)" data-level="6">
+                <span class="nav-number">B</span>
+                <span class="nav-title">Illusion Detector</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <button id="theme-toggle" class="theme-btn">☀️ Light</button>
+        </header>
+
+        <div id="progress-bar">
+            <div id="progress-fill"></div>
+            <span id="score-display">Score: 0%</span>
+        </div>
+
+        <main id="game-content">
+            <div id="welcome-screen" class="screen active">
+                <div class="welcome-header">
+                    <h1>Prompt Engineering for Self Growth</h1>
+                    <p class="subtitle">The Art of Asking the Right Question</p>
+                    <p class="creator">Created by: Sameer Goel</p>
+                </div>
+                <h2>🌐 Welcome to Your Journey</h2>
+                <p>This learning module is not just about using AI effectively—it's about shifting the way we think. It's spiritual.</p>
+                <p>You'll unlearn the rush for answers and start falling in love with questions again.</p>
+                <button id="start-game" class="btn-primary">Begin Your Journey</button>
+            </div>
+
+            <div id="level-screen" class="screen">
+                <div id="level-image">
+                    <img id="current-level-img" src="" alt="Level Visual" />
+                </div>
+                <div id="story-content">
+                    <h2 id="level-title"></h2>
+                    <div id="story-text"></div>
+                    <div id="benefits-list"></div>
+                </div>
+                <button id="continue-to-quiz" class="btn-primary">Continue</button>
+            </div>
+
+
+
+            <div id="quiz-screen" class="screen">
+                <div id="question-container">
+                    <h3 id="question-text"></h3>
+                    <div id="options-container"></div>
+                    <button id="submit-answer" class="btn-primary" disabled>Submit</button>
+                </div>
+                <div id="feedback-container" style="display: none;">
+                    <p id="feedback-text"></p>
+                    <div id="you-now-know">
+                        <h4>💡 Tip:</h4>
+                        <p id="knowledge-summary"></p>
+                    </div>
+                    <button id="next-question-btn" class="btn-primary">Next Question</button>
+                </div>
+            </div>
+
+            <div id="completion-screen" class="screen">
+                <h2>Congratulations, you learned the art of creative prompting.</h2>
+                <button id="restart-game" class="btn-secondary">Start Again</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
